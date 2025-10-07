@@ -19,4 +19,10 @@ DummyJSON API
 Figma og FigJam
 GitHub Projects og Wiki
 
+Du Skal
+
+Hold layoutet simpelt og overskueligt
+Brug 10 30 60 farve reglen.
+Tænk i grid-layout og responsivt design (mobil og desktop)
+
 [Link til Figma design her:](https://www.figma.com/design/8tIM2qUrDe4CiH8dS9OM5J/Store-Front?node-id=0-1&p=f&t=NHGjXt3D6vrc9YgL-0)
